@@ -1,0 +1,1 @@
+10/20/2015 v00.00.00.00.00012 Made JQuery Function For Character movement. NO CURRENT ACTUAL EMULATION YET. Changed Gitnore to JQuery.
